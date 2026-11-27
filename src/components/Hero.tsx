@@ -40,7 +40,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onExploreProjects }) =
             {/* Live Availability Tag */}
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-cyan-500/30 text-cyan-300 text-xs font-semibold backdrop-blur-md shadow-md shadow-cyan-950/40">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>{t('Available for Flutter Developer Roles & Projects', 'متاح للعمل والتوظيف كمطور فلاتر Flutter Developer')}</span>
+              <span>{t('Flutter Developer @ CyberCode Software & Marketing', 'مطور تطبيقات فلاتر بشركة CyberCode للبرمجة والتسويق الإلكتروني')}</span>
             </div>
 
             {/* Main Headline */}

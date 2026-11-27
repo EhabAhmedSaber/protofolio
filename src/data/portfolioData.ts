@@ -3,10 +3,12 @@ import { Project, SkillCategory, ExperienceItem } from '../types';
 export const PERSONAL_INFO = {
   name: 'Ehab Ahmed Saber',
   nameAr: 'إيهاب أحمد صابر',
-  role: 'Flutter Developer',
-  roleAr: 'مطور تطبيقات فلاتر (Flutter Developer)',
-  tagline: 'Flutter Developer crafting high-performance, responsive cross-platform mobile apps using Clean Architecture, MVVM, and versatile State Management (BLoC, Provider, Riverpod, GetX).',
-  taglineAr: 'مطور تطبيقات فلاتر (Flutter Developer) متخصص في بناء وتطوير تطبيقات أندرويد و iOS حديثة وعالية الأداء، بمعمارية Clean Architecture ونمط MVVM ومختلف حلول إدارة الحالة (BLoC, Provider, Riverpod, GetX).',
+  role: 'Flutter Developer at CyberCode',
+  roleAr: 'مطور تطبيقات فلاتر بشركة CyberCode',
+  company: 'CyberCode for Software & Digital Marketing',
+  companyAr: 'شركة CyberCode للبرمجة والتسويق الإلكتروني',
+  tagline: 'Flutter Developer at CyberCode crafting high-performance, responsive cross-platform mobile apps using Clean Architecture, MVVM, and versatile State Management (BLoC, Provider, Riverpod, GetX).',
+  taglineAr: 'مطور تطبيقات فلاتر (Flutter Developer) في شركة CyberCode للبرمجة والتسويق الإلكتروني، متخصص في بناء وتطوير تطبيقات أندرويد و iOS حديثة وعالية الأداء بمعمارية Clean Architecture ونمط MVVM.',
   email: 'ehabahmedelsheikh@gmail.com',
   phone: '01025273191',
   phoneFormatted: '+20 102 527 3191',
@@ -281,27 +283,27 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
   {
     period: '2023 - Present',
     periodAr: '2023 - حتى الآن',
-    role: 'Senior Flutter Software Engineer',
-    roleAr: 'مهندس أول تطبيقات فلاتر (Senior Flutter Engineer)',
-    company: 'Independent & Enterprise Client Solutions',
-    companyAr: 'حلول برمجية ومشاريع متقدمة للعملاء والشركات',
-    location: 'Remote / Hybrid',
-    locationAr: 'عن بُعد / هجين',
+    role: 'Flutter Developer',
+    roleAr: 'مطور تطبيقات فلاتر (Flutter Developer)',
+    company: 'CyberCode for Software & Digital Marketing',
+    companyAr: 'شركة CyberCode للبرمجة والتسويق الإلكتروني',
+    location: 'Egypt',
+    locationAr: 'مصر',
     bullets: [
-      'Architected and delivered large-scale Flutter applications complying with Clean Architecture and strict test-driven methodologies.',
-      'Engineered "Tamkeen", an inclusive government services simulation platform supporting 10 Saudi public applications across 58 interactive workflows.',
-      'Pioneered "Masar", an educational mobile engine with instantaneous LaTeX mathematical formula rendering (<16ms) and resilient countdown state management.',
-      'Reduced mobile memory footprint by 35% and achieved rock-solid 60 FPS transitions through smart repainting boundaries and stream optimization.',
-      'Configured CI/CD split-per-ABI release pipelines cutting average APK sizes down to ~12MB.'
+      'Engineering and delivering scalable, high-performance cross-platform Flutter applications for Android and iOS using Clean Architecture and MVVM.',
+      'Developing dynamic mobile features integrating RESTful APIs, Firebase cloud services, real-time push notifications, and local caching.',
+      'Implementing robust state management across client applications using BLoC, Cubit, Provider, and GetX based on project requirements.',
+      'Collaborating closely with UI/UX designers and backend engineers to convert design systems into fluid, responsive mobile interfaces.',
+      'Ensuring high code quality, clean architecture adherence, and performance optimization for 60 FPS transitions.'
     ],
     bulletsAr: [
-      'هندسة وبناء تطبيقات فلاتر ضخمة وفق مبادئ Clean Architecture والبرمجة المعيارية القابلة للتوسع.',
-      'تطوير منصة "تمكين" الرائدة لمحاكاة 10 تطبيقات حكومية وخدمية سعودية بواقع 58 سيناريو تفاعلي عالي الدقة.',
-      'ابتكار محرك "مسار" التعليمي القادر على معالجة صيغ الرياضيات (LaTeX) في زمن قياسي أقل من 16 مللي ثانية مع حفظ حالات الامتحانات.',
-      'تحسين استهلاك الذاكرة بنسبة 35% وتحقيق ثبات كامل بمعدل 60 إطار بالثانية عبر تحسين مسارات إعادة الرسم.',
-      'ضبط خطوط الإنتاج البرمجية بتقنية Split-per-ABI لتقليص حجم ملفات الـ APK إلى قرابة 12 ميجابايت فقط.'
+      'تطوير وبناء تطبيقات جوال متكاملة وعالية الأداء لنظامي Android و iOS باستخدام إطار عمل Flutter ومعمارية Clean Architecture ونمط MVVM.',
+      'ربط واجهات RESTful APIs، وخدمات Firebase السحابية، والإشعارات اللحظية، وتخزين البيانات المحلي بكفاءة عالية.',
+      'تطبيق حلول إدارة حالة مرنة واحترافية باستخدام BLoC و Cubit و Provider و GetX بما يتناسب مع متطلبات كل مشروع.',
+      'التعاون الوثيق مع مصممي الواجهات UI/UX وفرق الباك إند لتحويل التصاميم إلى واجهات تفاعلية متجاوبة وسلسة.',
+      'تحسين أداء واستقرار التطبيقات وضمان كود نظيف وسرعة عرض فائقة بمعدل 60 إطار بالثانية.'
     ],
-    technologies: ['Flutter 3.x', 'Dart 3', 'Clean Architecture', 'BLoC / Cubit', 'Firebase', 'Hive DB', 'Dio', 'Mocktail']
+    technologies: ['Flutter', 'Dart', 'MVVM', 'Clean Architecture', 'BLoC', 'Provider', 'GetX', 'REST API', 'Firebase']
   },
   {
     period: '2022 - 2023',

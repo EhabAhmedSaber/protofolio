@@ -56,12 +56,12 @@ CORE COMPETENCIES & TECHNICAL SKILLS
 
 WORK EXPERIENCE
 
-Senior Flutter Software Engineer | Independent & Enterprise Client Solutions (2023 - Present)
-- Architected and delivered large-scale Flutter applications complying with Clean Architecture and strict test-driven methodologies.
-- Engineered "Tamkeen", an inclusive government services simulation platform supporting 10 Saudi public applications across 58 interactive workflows.
-- Pioneered "Masar", an educational mobile engine with instantaneous LaTeX mathematical formula rendering (<16ms) and resilient countdown state management.
-- Reduced mobile memory footprint by 35% and achieved rock-solid 60 FPS transitions through smart repainting boundaries and stream optimization.
-- Configured CI/CD split-per-ABI release pipelines cutting average APK sizes down to ~12MB.
+Flutter Developer | CyberCode for Software & Digital Marketing (2023 - Present)
+- Engineering and delivering scalable, high-performance cross-platform Flutter applications for Android and iOS using Clean Architecture and MVVM.
+- Developing dynamic mobile features integrating RESTful APIs, Firebase cloud services, real-time push notifications, and local caching.
+- Implementing robust state management across client applications using BLoC, Cubit, Provider, and GetX based on project requirements.
+- Collaborating closely with UI/UX designers and backend engineers to convert design systems into fluid, responsive mobile interfaces.
+- Ensuring high code quality, clean architecture adherence, and performance optimization for 60 FPS transitions.
 
 Mobile Application Developer | Mobile Engineering Lab (2022 - 2023)
 - Developed 8+ feature-rich mobile applications including e-commerce storefronts, cinema discovery apps, and task management solutions.
