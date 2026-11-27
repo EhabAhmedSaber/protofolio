@@ -132,7 +132,7 @@ class TaskRepositoryImpl implements TaskRepository {
             <span>{t('Architecture Standards', 'معايير الهندسة البرمجية')}</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            {t('Strict Clean Architecture & Modular Design', 'معمارية كود نظيفة Clean Architecture وتصميم معياري')}
+            {t('Clean Architecture, MVVM & Modular Design', 'معمارية كود نظيفة Clean Architecture ونمط MVVM وتصميم معياري')}
           </h2>
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
             {t(

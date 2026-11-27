@@ -57,18 +57,18 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onExploreProjects }) =
             {/* Sub-tagline */}
             <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed font-normal">
               {t(
-                "Passionate Flutter Developer building high-performance, modern, and beautiful cross-platform mobile apps for Android & iOS using Clean Architecture and BLoC.",
-                "مطور تطبيقات فلاتر (Flutter Developer) متخصص في بناء وتطوير تطبيقات أندرويد و iOS حديثة وسريعة، بكود نظيف ومعمارية Clean Architecture وإدارة حالة احترافية عبر BLoC."
+                "Passionate Flutter Developer building high-performance, modern cross-platform mobile apps for Android & iOS using Clean Architecture, MVVM, and versatile State Management (BLoC, Provider, Riverpod, GetX).",
+                "مطور تطبيقات فلاتر (Flutter Developer) متخصص في بناء وتطوير تطبيقات أندرويد و iOS حديثة وعالية الأداء، بمعمارية Clean Architecture ونمط MVVM ومختلف حلول إدارة الحالة (BLoC, Provider, Riverpod, GetX)."
               )}
             </p>
 
             {/* Key Engineering Badges */}
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 pt-1">
               {[
-                { label: 'Clean Architecture Specialist', icon: <Layers size={13} className="text-cyan-400" /> },
-                { label: 'BLoC / Cubit Reactive State', icon: <Zap size={13} className="text-amber-400" /> },
-                { label: 'Offline-First & Hive DB', icon: <Shield size={13} className="text-emerald-400" /> },
-                { label: 'Split-per-ABI Optimization', icon: <Code2 size={13} className="text-indigo-400" /> }
+                { label: 'MVVM & Clean Architecture', icon: <Layers size={13} className="text-cyan-400" /> },
+                { label: 'BLoC • Provider • Riverpod • GetX', icon: <Zap size={13} className="text-amber-400" /> },
+                { label: 'Offline-First & Local Storage', icon: <Shield size={13} className="text-emerald-400" /> },
+                { label: 'REST APIs & Firebase', icon: <Code2 size={13} className="text-indigo-400" /> }
               ].map((badge, idx) => (
                 <div
                   key={idx}

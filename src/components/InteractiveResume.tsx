@@ -45,12 +45,12 @@ LinkedIn: ${PERSONAL_INFO.linkedin}
 Location: ${PERSONAL_INFO.location}
 
 PROFESSIONAL SUMMARY
-Senior Mobile Application Engineer specializing in Flutter & Dart with a proven track record of architecting scalable, offline-first applications utilizing Clean Architecture, BLoC/Cubit state management, and strict automated testing. Experienced in engineering complex enterprise solutions including government simulation platforms (Tamkeen: 10 public apps, 58 services) and real-time educational engines (Masar: <16ms LaTeX math processing).
+Passionate Flutter Developer with proven expertise delivering production-ready Android & iOS mobile applications using Clean Architecture, MVVM design pattern, and comprehensive state management solutions (BLoC, Cubit, Provider, Riverpod, GetX). Experienced in crafting scalable architectures, offline-first local caching, and seamless cross-platform user experiences.
 
 CORE COMPETENCIES & TECHNICAL SKILLS
 - Mobile & Framework: Flutter SDK 3.x, Dart 3.x, Android SDK, Platform Channels, Responsive Layouts.
-- Architecture: Clean Architecture, Feature-First Design, SOLID Principles, Design Patterns, Dependency Injection (GetIt).
-- State Management: BLoC, Cubit, Provider, Riverpod, Unidirectional Data Flow.
+- Architecture: Clean Architecture, MVVM (Model-View-ViewModel), Feature-First Design, SOLID Principles, Repository Pattern, Dependency Injection (GetIt).
+- State Management: BLoC, Cubit, Provider, Riverpod, GetX, Unidirectional Data Flows.
 - Storage & Networking: Hive NoSQL (Offline-First), Dio HTTP Client, RESTful APIs, Firebase (Firestore, Auth, FCM), SharedPreferences.
 - Quality & DevOps: BLoC Testing (bloc_test), Unit Testing (mocktail), Split-per-ABI APK optimization (~12MB builds), Git, CI/CD.
 

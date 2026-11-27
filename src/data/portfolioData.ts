@@ -5,8 +5,8 @@ export const PERSONAL_INFO = {
   nameAr: 'إيهاب أحمد صابر',
   role: 'Flutter Developer',
   roleAr: 'مطور تطبيقات فلاتر (Flutter Developer)',
-  tagline: 'Flutter Developer building high-performance, modern, and beautiful mobile applications for Android & iOS with Clean Architecture and BLoC.',
-  taglineAr: 'مطور تطبيقات فلاتر (Flutter Developer) متخصص في بناء وتطوير تطبيقات أندرويد و iOS حديثة وسريعة، بكود نظيف ومعمارية Clean Architecture وإدارة حالة عبر BLoC.',
+  tagline: 'Flutter Developer crafting high-performance, responsive cross-platform mobile apps using Clean Architecture, MVVM, and versatile State Management (BLoC, Provider, Riverpod, GetX).',
+  taglineAr: 'مطور تطبيقات فلاتر (Flutter Developer) متخصص في بناء وتطوير تطبيقات أندرويد و iOS حديثة وعالية الأداء، بمعمارية Clean Architecture ونمط MVVM ومختلف حلول إدارة الحالة (BLoC, Provider, Riverpod, GetX).',
   email: 'ehabahmedelsheikh@gmail.com',
   phone: '01025273191',
   phoneFormatted: '+20 102 527 3191',
@@ -236,9 +236,9 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     titleAr: 'الهندسة المعمارية وأنماط التصميم',
     icon: 'Layers',
     skills: [
-      { name: 'Clean Architecture', level: 98, description: 'Strict separation of Presentation, Domain (Entities, Use Cases), and Data layers', descriptionAr: 'فصل صارم بين طبقات العرض ومجال الأعمال والبيانات لضمان قابلية التوسع', highlight: true },
+      { name: 'Clean Architecture & MVVM', level: 98, description: 'Decoupled presentation, domain, and data layers with MVVM reactive data binding', descriptionAr: 'فصل طبقات العرض ومجال الأعمال والبيانات مع تطبيق نمط MVVM للربط التفاعلي', highlight: true },
       { name: 'SOLID Principles & OOP', level: 95, description: 'Decoupled, modular, highly maintainable, and enterprise-grade codebases', descriptionAr: 'كتابة كود معياري، قابل لإعادة الاستخدام والصيانة بأعلى المعايير' },
-      { name: 'Design Patterns', level: 92, description: 'Repository, Factory, Singleton, Observer, Adapter, Dependency Injection', descriptionAr: 'تطبيق نماذج التصميم المعيارية كـ Repository و DI و Observer' },
+      { name: 'Design Patterns', level: 94, description: 'Repository, Factory, Singleton, Observer, Adapter, Dependency Injection (GetIt)', descriptionAr: 'تطبيق نماذج التصميم المعيارية كـ Repository و DI و Observer' },
       { name: 'Feature-First Modularity', level: 96, description: 'Autonomous feature modules enabling enterprise scalability and team collaboration', descriptionAr: 'تقسيم المشروع لموديولات مستقلة لكل ميزة لتسهيل العمل الجماعي والتوسع' }
     ]
   },
@@ -248,9 +248,9 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     icon: 'Cpu',
     skills: [
       { name: 'BLoC & Cubit (flutter_bloc)', level: 98, description: 'Predictable unidirectional data flows, reactive state transformation, clean events', descriptionAr: 'التدفق الأحادي للبيانات، إدارة الحالات التفاعلية، ومعالجة الأحداث باحترافية', highlight: true },
-      { name: 'Provider', level: 92, description: 'Context-based dependency dispatch and lightweight state listening', descriptionAr: 'إدارة حالة خفيفة وتوزيع الاعتماديات بكفاءة' },
-      { name: 'Riverpod', level: 88, description: 'Compile-safe providers, auto-dispose, family scoping', descriptionAr: 'إدارة حالة آمنة برمجياً مع دعم الـ Scoping والتخلص التلقائي' },
-      { name: 'Reactive Programming (RxDart)', level: 88, description: 'Debounce, switchMap, combineLatest stream manipulations', descriptionAr: 'معالجة التدفقات المعقدة ومزامنة البيانات اللحظية' }
+      { name: 'Provider', level: 94, description: 'Context-based dependency dispatch and lightweight state listening', descriptionAr: 'إدارة حالة خفيفة وتوزيع الاعتماديات بكفاءة عالية' },
+      { name: 'Riverpod', level: 92, description: 'Compile-safe providers, auto-dispose, family scoping and reactive state', descriptionAr: 'إدارة حالة آمنة برمجياً مع دعم الـ Scoping والتخلص التلقائي' },
+      { name: 'GetX', level: 92, description: 'High-velocity reactive state management, route navigation, and dependency injection', descriptionAr: 'إدارة حالة سريعة وتفاعلية مع التحكم الكامل في التنقل والاعتماديات' }
     ]
   },
   {
