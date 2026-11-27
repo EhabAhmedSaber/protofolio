@@ -100,17 +100,13 @@ export const ExperienceTimeline: React.FC = () => {
               <div className="p-2 rounded-xl bg-purple-600/20 text-purple-400 border border-purple-500/30">
                 <GraduationCap size={18} />
               </div>
-              <span>{t('Education & Honors', 'التعليم الأكاديمي')}</span>
+              <span>{t('Education', 'التعليم الأكاديمي')}</span>
             </h3>
 
             <div className="p-6 rounded-2xl bg-[#0c101d] border border-purple-500/30 space-y-4 shadow-xl">
               <div className="flex items-center justify-between">
                 <span className="px-2.5 py-0.5 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 font-mono text-[11px]">
                   {t(EDUCATION_DATA.period, EDUCATION_DATA.periodAr)}
-                </span>
-                <span className="flex items-center gap-1 text-emerald-400 text-xs font-bold">
-                  <Award size={14} />
-                  <span>{t(EDUCATION_DATA.grade, EDUCATION_DATA.gradeAr)}</span>
                 </span>
               </div>
 

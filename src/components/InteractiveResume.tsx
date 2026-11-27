@@ -76,7 +76,6 @@ FEATURED PROJECTS
 
 EDUCATION
 Bachelor of Computer Science - Faculty of Computers and Information, Minia University (Class of 2023)
-Grade: Excellent with Honors (تقدير ممتاز مع مرتبة الشرف)
 `.trim();
   };
 
@@ -307,7 +306,7 @@ Grade: Excellent with Honors (تقدير ممتاز مع مرتبة الشرف)
               {/* Education */}
               <div className="space-y-2">
                 <h3 className="text-xs font-black tracking-wider uppercase text-slate-900 border-b border-slate-300 pb-1">
-                  Education & Honors
+                  Education
                 </h3>
                 <div className="flex justify-between items-baseline text-xs">
                   <div>
@@ -316,7 +315,6 @@ Grade: Excellent with Honors (تقدير ممتاز مع مرتبة الشرف)
                   </div>
                   <div className="text-right font-mono text-slate-600">
                     <div>{EDUCATION_DATA.period}</div>
-                    <div className="font-bold text-emerald-800">{EDUCATION_DATA.grade}</div>
                   </div>
                 </div>
               </div>

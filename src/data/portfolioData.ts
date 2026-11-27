@@ -335,8 +335,6 @@ export const EDUCATION_DATA = {
   universityAr: 'كلية الحاسبات والمعلومات - جامعة المنيا (دفعة 2023)',
   period: '2019 - 2023',
   periodAr: '2019 - 2023 (دفعة 2023)',
-  grade: 'Excellent with Honors',
-  gradeAr: 'تقدير ممتاز مع مرتبة الشرف',
   details: 'Graduated from Minia University Faculty of Computers and Information in 2023. Specialized in Mobile Application Architecture, Flutter & Dart engineering, Data Structures & Algorithms, Object-Oriented Analysis & Design, and Distributed Systems.',
-  detailsAr: 'خريج كلية الحاسبات والمعلومات جامعة المنيا دفعة 2023 بتقدير ممتاز مع مرتبة الشرف. تخصص في معمارية وتطوير تطبيقات الجوال بإطار عمل Flutter/Dart، هياكل البيانات والخوارزميات، وتصميم النظم البرمجية المعيارية.'
+  detailsAr: 'خريج كلية الحاسبات والمعلومات جامعة المنيا دفعة 2023. تخصص في معمارية وتطوير تطبيقات الجوال بإطار عمل Flutter/Dart، هياكل البيانات والخوارزميات، وتصميم النظم البرمجية المعيارية.'
 };
