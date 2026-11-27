@@ -281,8 +281,8 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const EXPERIENCE_DATA: ExperienceItem[] = [
   {
-    period: '2023 - Present',
-    periodAr: '2023 - حتى الآن',
+    period: 'May 2026 - Present',
+    periodAr: 'مايو 2026 - حتى الآن',
     role: 'Flutter Developer',
     roleAr: 'مطور تطبيقات فلاتر (Flutter Developer)',
     company: 'CyberCode for Software & Digital Marketing',
@@ -306,27 +306,27 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
     technologies: ['Flutter', 'Dart', 'MVVM', 'Clean Architecture', 'BLoC', 'Provider', 'GetX', 'REST API', 'Firebase']
   },
   {
-    period: '2022 - 2023',
-    periodAr: '2022 - 2023',
-    role: 'Mobile Application Developer (Flutter & Dart)',
-    roleAr: 'مطور تطبيقات جوال (فلاتر ودارت)',
-    company: 'Mobile Engineering Lab',
-    companyAr: 'مختبر هندسة البرمجيات وتطبيقات الجوال',
-    location: 'Cairo, Egypt',
-    locationAr: 'القاهرة، مصر',
+    period: 'Aug 2023 - May 2026',
+    periodAr: 'أغسطس 2023 - مايو 2026',
+    role: 'Flutter Developer',
+    roleAr: 'مطور تطبيقات فلاتر (Flutter Developer)',
+    company: 'HappyPrograms',
+    companyAr: 'شركة HappyPrograms للبرمجيات',
+    location: 'Egypt',
+    locationAr: 'مصر',
     bullets: [
-      'Developed 8+ feature-rich mobile applications including e-commerce storefronts, cinema discovery apps, and task management solutions.',
-      'Implemented offline-first architectures utilizing Hive NoSQL database, ensuring uninterrupted user productivity without internet connectivity.',
+      'Developed 8+ feature-rich commercial and consumer mobile applications with responsive Material 3 and Cupertino interfaces.',
+      'Architected offline-first mobile solutions using Hive NoSQL database and secure cached storage for seamless offline access.',
       'Integrated complex RESTful APIs with automated Dio interceptors, error fallback banners, and bearer token refreshing flows.',
-      'Crafted interactive custom animations, page route transitions, and responsive layouts tailored for both smartphones and tablets.'
+      'Designed and executed interactive custom animations, page route transitions, and tested components with Mocktail.'
     ],
     bulletsAr: [
-      'تطوير أكثر من 8 تطبيقات جوال غنية بالميزات تشمل المتاجر الإلكترونية، وتطبيقات الأفلام، وحلول إدارة المهام.',
-      'تطبيق بنية برمجية تدعم العمل بدون إنترنت Offline-First باستخدام قاعدة بيانات Hive فائقة السرعة.',
+      'تطوير أكثر من 8 تطبيقات جوال غنية بالميزات للعملاء والمستخدمين بواجهات عصرية متجاوبة مع مختلف مقاسات الشاشات.',
+      'تطبيق بنية برمجية تدعم العمل بدون إنترنت Offline-First باستخدام قاعدة بيانات Hive فائقة السرعة والتخزين الآمن.',
       'ربط واجهات RESTful APIs المعقدة مع معترضي طلبات Dio، وآليات معالجة انقطاع الاتصال وتجديد التوكنات.',
-      'تصميم رسوم متحركة مخصصة وانتقالات سلسة بين الصفحات مع واجهات متجاوبة على مختلف قياسات الشاشات.'
+      'تصميم رسوم متحركة مخصصة وانتقالات سلسة بين الصفحات واختبار دقة العمليات بالكامل.'
     ],
-    technologies: ['Flutter', 'Dart', 'Hive DB', 'REST API', 'Provider / BLoC', 'Git', 'Clean Code']
+    technologies: ['Flutter', 'Dart', 'MVVM', 'Clean Architecture', 'Hive DB', 'REST API', 'BLoC', 'Provider', 'GetX']
   }
 ];
 

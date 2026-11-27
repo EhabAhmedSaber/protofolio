@@ -56,18 +56,18 @@ CORE COMPETENCIES & TECHNICAL SKILLS
 
 WORK EXPERIENCE
 
-Flutter Developer | CyberCode for Software & Digital Marketing (2023 - Present)
+Flutter Developer | CyberCode for Software & Digital Marketing (May 2026 - Present)
 - Engineering and delivering scalable, high-performance cross-platform Flutter applications for Android and iOS using Clean Architecture and MVVM.
 - Developing dynamic mobile features integrating RESTful APIs, Firebase cloud services, real-time push notifications, and local caching.
 - Implementing robust state management across client applications using BLoC, Cubit, Provider, and GetX based on project requirements.
 - Collaborating closely with UI/UX designers and backend engineers to convert design systems into fluid, responsive mobile interfaces.
 - Ensuring high code quality, clean architecture adherence, and performance optimization for 60 FPS transitions.
 
-Mobile Application Developer | Mobile Engineering Lab (2022 - 2023)
-- Developed 8+ feature-rich mobile applications including e-commerce storefronts, cinema discovery apps, and task management solutions.
-- Implemented offline-first architectures utilizing Hive NoSQL database, ensuring uninterrupted user productivity without internet connectivity.
+Flutter Developer | HappyPrograms (Aug 2023 - May 2026)
+- Developed 8+ feature-rich commercial and consumer mobile applications with responsive Material 3 and Cupertino interfaces.
+- Architected offline-first mobile solutions using Hive NoSQL database and secure cached storage for seamless offline access.
 - Integrated complex RESTful APIs with automated Dio interceptors, error fallback banners, and bearer token refreshing flows.
-- Crafted interactive custom animations, page route transitions, and responsive layouts tailored for both smartphones and tablets.
+- Designed and executed interactive custom animations, page route transitions, and tested components with Mocktail.
 
 FEATURED PROJECTS
 - Tamkeen App: Digital inclusion platform with 10 simulated Saudi public apps & 58 interactive services, Rafiqi AI voice assistant, and Firebase Admin dashboard.
