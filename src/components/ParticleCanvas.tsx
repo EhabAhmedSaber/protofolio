@@ -1,9 +1,7 @@
 import React, { useEffect, useRef } from 'react';
-import { useTheme } from '../context/ThemeContext';
 
 export const ParticleCanvas: React.FC = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const { themeConfig } = useTheme();
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -23,7 +21,7 @@ export const ParticleCanvas: React.FC = () => {
     };
     window.addEventListener('resize', handleResize);
 
-    const mouse = { x: -1000, y: -1000, radius: 140 };
+    const mouse = { x: -1000, y: -1000, radius: 150 };
 
     const handleMouseMove = (e: MouseEvent) => {
       mouse.x = e.clientX;
@@ -37,8 +35,9 @@ export const ParticleCanvas: React.FC = () => {
     window.addEventListener('mousemove', handleMouseMove);
     window.addEventListener('mouseleave', handleMouseLeave);
 
-    const particleCount = Math.min(Math.floor((width * height) / 11000), 120);
-    const colors = themeConfig.particleColors;
+    const particleCount = Math.min(Math.floor((width * height) / 11000), 110);
+    // Eye-catching signature tech palette: Neon Cyan, Electric Blue, Violet, Mint
+    const colors = ['#00f0ff', '#38bdf8', '#818cf8', '#a855f7', '#34d399'];
 
     const particles: {
       x: number;
@@ -58,24 +57,24 @@ export const ParticleCanvas: React.FC = () => {
         vy: (Math.random() - 0.5) * 0.7,
         size: Math.random() * 2 + 1,
         color: colors[Math.floor(Math.random() * colors.length)],
-        baseAlpha: Math.random() * 0.5 + 0.2,
+        baseAlpha: Math.random() * 0.5 + 0.25,
       });
     }
 
     const render = () => {
       ctx.clearRect(0, 0, width, height);
 
-      // Draw faint connections
+      // Draw glowing connections
       for (let i = 0; i < particles.length; i++) {
         for (let j = i + 1; j < particles.length; j++) {
           const dx = particles[i].x - particles[j].x;
           const dy = particles[i].y - particles[j].y;
           const dist = Math.sqrt(dx * dx + dy * dy);
 
-          if (dist < 130) {
-            const alpha = (1 - dist / 130) * 0.15;
+          if (dist < 135) {
+            const alpha = (1 - dist / 135) * 0.18;
             ctx.beginPath();
-            ctx.strokeStyle = `rgba(168, 85, 247, ${alpha})`;
+            ctx.strokeStyle = `rgba(56, 189, 248, ${alpha})`;
             ctx.lineWidth = 0.8;
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[j].x, particles[j].y);
@@ -107,7 +106,7 @@ export const ParticleCanvas: React.FC = () => {
         ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
         ctx.fillStyle = p.color;
         ctx.globalAlpha = p.baseAlpha;
-        ctx.shadowBlur = 10;
+        ctx.shadowBlur = 12;
         ctx.shadowColor = p.color;
         ctx.fill();
         ctx.shadowBlur = 0;
@@ -125,12 +124,12 @@ export const ParticleCanvas: React.FC = () => {
       window.removeEventListener('mouseleave', handleMouseLeave);
       cancelAnimationFrame(animationFrameId);
     };
-  }, [themeConfig]);
+  }, []);
 
   return (
     <canvas
       ref={canvasRef}
-      className="fixed inset-0 pointer-events-none z-0 opacity-70"
+      className="fixed inset-0 pointer-events-none z-0 opacity-80"
     />
   );
 };
