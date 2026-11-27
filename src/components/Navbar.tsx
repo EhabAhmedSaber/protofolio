@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useLanguage } from '../context/LanguageContext';
+import { useTheme, ColorTheme } from '../context/ThemeContext';
 import { sounds } from '../utils/sound';
 import {
   Layers,
@@ -11,7 +12,8 @@ import {
   X,
   Terminal,
   Send,
-  Sparkles
+  Sparkles,
+  Palette
 } from 'lucide-react';
 
 interface NavbarProps {
@@ -21,9 +23,17 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onToggleTerminal }) => {
   const { lang, setLang, t, isRtl } = useLanguage();
+  const { theme, setTheme, themeConfig } = useTheme();
   const [scrolled, setScrolled] = useState(false);
   const [soundEnabled, setSoundEnabled] = useState(sounds.enabled);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const cycleTheme = () => {
+    sounds.playPop();
+    const order: ColorTheme[] = ['cyber', 'emerald', 'sunset'];
+    const nextIdx = (order.indexOf(theme) + 1) % order.length;
+    setTheme(order[nextIdx]);
+  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -96,6 +106,19 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onToggleTerminal }
 
         {/* Right Action Icons & Buttons */}
         <div className="hidden sm:flex items-center gap-2.5">
+          {/* Color Theme Switcher */}
+          <button
+            onClick={cycleTheme}
+            aria-label="Toggle Color Theme"
+            title={`Switch Theme (Current: ${themeConfig.name})`}
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-800/60 hover:bg-slate-700/60 text-slate-300 hover:text-white border border-white/10 transition-colors"
+          >
+            <Palette size={15} style={{ color: themeConfig.accentColor }} />
+            <span className="text-xs font-mono font-bold" style={{ color: themeConfig.accentColor }}>
+              {t(themeConfig.name, themeConfig.nameAr)}
+            </span>
+          </button>
+
           {/* Sound Toggle */}
           <button
             onClick={toggleSound}

@@ -55,7 +55,7 @@ export const Contact: React.FC = () => {
   const whatsappMessage = encodeURIComponent(
     `Hello Ehab, I came across your Flutter portfolio and would like to discuss an opportunity.`
   );
-  const whatsappUrl = `https://wa.me/201025708819?text=${whatsappMessage}`;
+  const whatsappUrl = `${PERSONAL_INFO.whatsapp}?text=${whatsappMessage}`;
 
   return (
     <section id="contact" className="py-24 relative overflow-hidden">
@@ -117,7 +117,7 @@ export const Contact: React.FC = () => {
                   </div>
                   <div>
                     <span className="text-xs text-slate-400 font-semibold">{t('Direct WhatsApp', 'محادثة واتساب سريعة')}</span>
-                    <div className="text-sm font-bold text-white">{t('Instant Messaging', 'رد سريع ومباشر')}</div>
+                    <div className="text-sm font-bold text-white font-mono">{PERSONAL_INFO.phoneFormatted}</div>
                   </div>
                 </div>
                 <a
@@ -128,6 +128,29 @@ export const Contact: React.FC = () => {
                   className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold shadow-md shadow-emerald-600/30 transition-all flex items-center gap-1.5"
                 >
                   <span>{t('Chat', 'مراسلة')}</span>
+                  <span>→</span>
+                </a>
+              </div>
+            </div>
+
+            {/* Direct Phone Call Card */}
+            <div className="p-6 rounded-3xl bg-[#0c101d] border border-cyan-500/30 hover:border-cyan-500/60 transition-all space-y-3 shadow-xl">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-3">
+                  <div className="p-3 rounded-2xl bg-cyan-600/20 text-cyan-400 border border-cyan-500/30">
+                    <PhoneCall size={20} />
+                  </div>
+                  <div>
+                    <span className="text-xs text-slate-400 font-semibold">{t('Direct Phone / Call', 'اتصال هاتفي مباشر')}</span>
+                    <div className="text-sm font-bold text-white font-mono">{PERSONAL_INFO.phoneFormatted}</div>
+                  </div>
+                </div>
+                <a
+                  href={`tel:${PERSONAL_INFO.phone}`}
+                  onClick={() => sounds.playClick()}
+                  className="px-4 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold shadow-md shadow-cyan-600/30 transition-all flex items-center gap-1.5"
+                >
+                  <span>{t('Call', 'اتصال')}</span>
                   <span>→</span>
                 </a>
               </div>

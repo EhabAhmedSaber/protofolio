@@ -8,9 +8,11 @@ export const PERSONAL_INFO = {
   tagline: 'Architecting scalable, offline-first, high-performance mobile ecosystems with Clean Architecture & fluid 60 FPS micro-interactions.',
   taglineAr: 'بناء وتطوير تطبيقات جوال متكاملة، فائقة الأداء، مدعومة ببنية برمجية نظيفة Clean Architecture وتجربة مستخدم سلسة 60 إطار بالثانية.',
   email: 'ehabahmedelsheikh@gmail.com',
+  phone: '01025273191',
+  phoneFormatted: '+20 102 527 3191',
   github: 'https://github.com/EhabAhmedSaber',
   linkedin: 'https://www.linkedin.com/in/ehab-ahmed-saber',
-  whatsapp: 'https://wa.me/201025708819', // standard placeholder / contact link
+  whatsapp: 'https://wa.me/201025273191',
   location: 'Cairo, Egypt (Available Globally / Remote & Relocation)',
   locationAr: 'القاهرة، مصر (متاح للعمل عن بُعد وللانتقال دولياً)',
   yearsExperience: '3+',
@@ -327,14 +329,14 @@ export const EXPERIENCE_DATA: ExperienceItem[] = [
 ];
 
 export const EDUCATION_DATA = {
-  degree: 'Bachelor of Computer Science / Information Technology',
-  degreeAr: 'بكالوريوس علوم الحاسب وتكنولوجيا المعلومات',
-  university: 'Reputable University in Egypt',
-  universityAr: 'جامعة معتمدة - جمهورية مصر العربية',
+  degree: 'Bachelor of Computer Science',
+  degreeAr: 'بكالوريوس الحاسبات والمعلومات',
+  university: 'Faculty of Computers and Information, Minia University',
+  universityAr: 'كلية الحاسبات والمعلومات - جامعة المنيا (دفعة 2023)',
   period: '2019 - 2023',
-  periodAr: '2019 - 2023',
+  periodAr: '2019 - 2023 (دفعة 2023)',
   grade: 'Excellent with Honors',
   gradeAr: 'تقدير ممتاز مع مرتبة الشرف',
-  details: 'Specialized in Software Engineering, Data Structures & Algorithms, Object-Oriented Analysis & Design, Database Systems, and Mobile Systems Architecture.',
-  detailsAr: 'تخصص في هندسة البرمجيات، هياكل البيانات والخوارزميات، تحليل وتصميم النظم كائنية التوجه، أنظمة قواعد البيانات، ومعمارية تطبيقات الجوال.'
+  details: 'Graduated from Minia University Faculty of Computers and Information in 2023. Specialized in Mobile Application Architecture, Flutter & Dart engineering, Data Structures & Algorithms, Object-Oriented Analysis & Design, and Distributed Systems.',
+  detailsAr: 'خريج كلية الحاسبات والمعلومات جامعة المنيا دفعة 2023 بتقدير ممتاز مع مرتبة الشرف. تخصص في معمارية وتطوير تطبيقات الجوال بإطار عمل Flutter/Dart، هياكل البيانات والخوارزميات، وتصميم النظم البرمجية المعيارية.'
 };

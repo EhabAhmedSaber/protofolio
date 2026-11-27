@@ -1,7 +1,9 @@
 import React, { useEffect, useRef } from 'react';
+import { useTheme } from '../context/ThemeContext';
 
 export const ParticleCanvas: React.FC = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const { themeConfig } = useTheme();
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -35,7 +37,9 @@ export const ParticleCanvas: React.FC = () => {
     window.addEventListener('mousemove', handleMouseMove);
     window.addEventListener('mouseleave', handleMouseLeave);
 
-    const particleCount = Math.min(Math.floor((width * height) / 12000), 100);
+    const particleCount = Math.min(Math.floor((width * height) / 11000), 120);
+    const colors = themeConfig.particleColors;
+
     const particles: {
       x: number;
       y: number;
@@ -45,14 +49,6 @@ export const ParticleCanvas: React.FC = () => {
       color: string;
       baseAlpha: number;
     }[] = [];
-
-    const colors = [
-      '#0284c7', // Sky
-      '#00b4d8', // Flutter Cyan
-      '#6366f1', // Indigo
-      '#38bdf8', // Light blue
-      '#06b6d4', // Cyan
-    ];
 
     for (let i = 0; i < particleCount; i++) {
       particles.push({
@@ -79,7 +75,7 @@ export const ParticleCanvas: React.FC = () => {
           if (dist < 130) {
             const alpha = (1 - dist / 130) * 0.15;
             ctx.beginPath();
-            ctx.strokeStyle = `rgba(56, 189, 248, ${alpha})`;
+            ctx.strokeStyle = `rgba(168, 85, 247, ${alpha})`;
             ctx.lineWidth = 0.8;
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[j].x, particles[j].y);
@@ -129,7 +125,7 @@ export const ParticleCanvas: React.FC = () => {
       window.removeEventListener('mouseleave', handleMouseLeave);
       cancelAnimationFrame(animationFrameId);
     };
-  }, []);
+  }, [themeConfig]);
 
   return (
     <canvas

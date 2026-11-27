@@ -38,6 +38,7 @@ export const InteractiveResume: React.FC<InteractiveResumeProps> = ({ isOpen, on
     return `
 EHAB AHMED SABER
 Senior Flutter & Mobile Application Engineer
+Phone: ${PERSONAL_INFO.phoneFormatted} (${PERSONAL_INFO.phone})
 Email: ${PERSONAL_INFO.email}
 GitHub: ${PERSONAL_INFO.github}
 LinkedIn: ${PERSONAL_INFO.linkedin}
@@ -74,8 +75,8 @@ FEATURED PROJECTS
 - Task Manager Pro: Production-ready offline-first application with Hive database, Dio networking, Mocktail testing, and split-per-ABI builds (~12MB).
 
 EDUCATION
-Bachelor of Computer Science / Information Technology (2019 - 2023)
-Grade: Excellent with Honors
+Bachelor of Computer Science - Faculty of Computers and Information, Minia University (Class of 2023)
+Grade: Excellent with Honors (تقدير ممتاز مع مرتبة الشرف)
 `.trim();
   };
 
@@ -194,6 +195,11 @@ Grade: Excellent with Honors
                 </div>
 
                 <div className="text-xs font-mono text-slate-700 space-y-1 sm:text-right">
+                  <div>
+                    <a href={`tel:${PERSONAL_INFO.phone}`} className="text-sky-700 font-bold hover:underline">
+                      {PERSONAL_INFO.phoneFormatted}
+                    </a>
+                  </div>
                   <div>
                     <a href={`mailto:${PERSONAL_INFO.email}`} className="text-sky-700 hover:underline">
                       {PERSONAL_INFO.email}

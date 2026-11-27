@@ -4,14 +4,32 @@
 
 :root {
   color-scheme: dark;
+  --accent: #00F0FF;
+  --accent-glow: rgba(0, 240, 255, 0.4);
+}
+
+[data-theme='cyber'] {
+  --accent: #00F0FF;
+  --accent-glow: rgba(0, 240, 255, 0.4);
+}
+
+[data-theme='emerald'] {
+  --accent: #10B981;
+  --accent-glow: rgba(16, 185, 129, 0.4);
+}
+
+[data-theme='sunset'] {
+  --accent: #F59E0B;
+  --accent-glow: rgba(245, 158, 11, 0.4);
 }
 
 body {
   margin: 0;
   padding: 0;
-  background-color: #07090e;
+  background-color: #05070e;
   overflow-x: hidden;
   font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+  transition: background-color 0.4s ease;
 }
 
 /* Custom Scrollbar */
