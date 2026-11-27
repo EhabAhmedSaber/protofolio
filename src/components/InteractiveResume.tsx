@@ -37,7 +37,7 @@ export const InteractiveResume: React.FC<InteractiveResumeProps> = ({ isOpen, on
   const getAtsText = () => {
     return `
 EHAB AHMED SABER
-Senior Flutter & Mobile Application Engineer
+Flutter Developer
 Phone: ${PERSONAL_INFO.phoneFormatted} (${PERSONAL_INFO.phone})
 Email: ${PERSONAL_INFO.email}
 GitHub: ${PERSONAL_INFO.github}

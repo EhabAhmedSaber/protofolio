@@ -40,25 +40,26 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onExploreProjects }) =
             {/* Live Availability Tag */}
             <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-cyan-500/30 text-cyan-300 text-xs font-semibold backdrop-blur-md shadow-md shadow-cyan-950/40">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>{t('Available for Senior Flutter Roles & High-Impact Contracts', 'متاح للتوظيف والتعاقد في مشاريع فلاتر المتقدمة')}</span>
+              <span>{t('Available for Flutter Developer Roles & Projects', 'متاح للعمل والتوظيف كمطور فلاتر Flutter Developer')}</span>
             </div>
 
             {/* Main Headline */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.15]">
-              {t('Engineering Fluid', 'هندسة تجارب جوال')} <br />
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.2]">
+              {t("Hi, I'm ", "أهلاً، أنا ")}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-sky-400 to-indigo-400">
-                {t('60 FPS Mobile Ecosystems', 'فائقة السرعة 60 FPS')}
+                {t("Ehab Ahmed", "إيهاب أحمد")}
               </span> <br />
-              {t('& Clean Architecture', 'بمعمارية برمجية نظيفة')}
+              <span className="text-white font-extrabold text-3xl sm:text-4xl lg:text-5xl">
+                {t("Flutter Developer", "Flutter Developer")}
+              </span>
             </h1>
 
             {/* Sub-tagline */}
             <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed font-normal">
               {t(
-                'Hi, I am ',
-                'مرحباً، أنا '
+                "Passionate Flutter Developer building high-performance, modern, and beautiful cross-platform mobile apps for Android & iOS using Clean Architecture and BLoC.",
+                "مطور تطبيقات فلاتر (Flutter Developer) متخصص في بناء وتطوير تطبيقات أندرويد و iOS حديثة وسريعة، بكود نظيف ومعمارية Clean Architecture وإدارة حالة احترافية عبر BLoC."
               )}
-              <strong className="text-white font-bold">{t(PERSONAL_INFO.name, PERSONAL_INFO.nameAr)}</strong>. {t(PERSONAL_INFO.tagline, PERSONAL_INFO.taglineAr)}
             </p>
 
             {/* Key Engineering Badges */}
