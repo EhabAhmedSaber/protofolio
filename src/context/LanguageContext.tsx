@@ -12,12 +12,25 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [lang, setLangState] = useState<Language>(() => {
-    return (localStorage.getItem('preferred_lang') as Language) || 'en';
+    try {
+      if (typeof window !== 'undefined' && window.localStorage) {
+        return (localStorage.getItem('preferred_lang') as Language) || 'en';
+      }
+    } catch {
+      // Storage access disabled or restricted
+    }
+    return 'en';
   });
 
   const setLang = (newLang: Language) => {
     setLangState(newLang);
-    localStorage.setItem('preferred_lang', newLang);
+    try {
+      if (typeof window !== 'undefined' && window.localStorage) {
+        localStorage.setItem('preferred_lang', newLang);
+      }
+    } catch {
+      // Ignore
+    }
   };
 
   const isRtl = lang === 'ar';

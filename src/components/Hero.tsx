@@ -6,6 +6,8 @@ import { PhoneSimulator } from './PhoneSimulator';
 import { GithubIcon } from './Icons';
 import {
   FileText,
+  Sparkles,
+  ArrowRight,
   Mail,
   CheckCircle,
   Code2,
