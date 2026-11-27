@@ -1,0 +1,340 @@
+import { Project, SkillCategory, ExperienceItem } from '../types';
+
+export const PERSONAL_INFO = {
+  name: 'Ehab Ahmed Saber',
+  nameAr: 'إيهاب أحمد صابر',
+  role: 'Senior Flutter & Mobile Application Engineer',
+  roleAr: 'مهندس أول تطبيقات الهاتف المحمول و فلاتر',
+  tagline: 'Architecting scalable, offline-first, high-performance mobile ecosystems with Clean Architecture & fluid 60 FPS micro-interactions.',
+  taglineAr: 'بناء وتطوير تطبيقات جوال متكاملة، فائقة الأداء، مدعومة ببنية برمجية نظيفة Clean Architecture وتجربة مستخدم سلسة 60 إطار بالثانية.',
+  email: 'ehabahmedelsheikh@gmail.com',
+  github: 'https://github.com/EhabAhmedSaber',
+  linkedin: 'https://www.linkedin.com/in/ehab-ahmed-saber',
+  whatsapp: 'https://wa.me/201025708819', // standard placeholder / contact link
+  location: 'Cairo, Egypt (Available Globally / Remote & Relocation)',
+  locationAr: 'القاهرة، مصر (متاح للعمل عن بُعد وللانتقال دولياً)',
+  yearsExperience: '3+',
+  completedProjects: '20+',
+  cleanCodeScore: '100%',
+  framerateScore: '60 FPS',
+};
+
+export const PROJECTS_DATA: Project[] = [
+  {
+    id: 'tamkeen-app',
+    title: 'Tamkeen App (تمكين)',
+    titleAr: 'تطبيق تمكين التعليمي والمحاكاة الرقمية',
+    category: 'Enterprise & Gov',
+    shortDesc: 'A mission-critical digital inclusion platform simulating 10 governmental & public Saudi applications with 58 interactive workflows.',
+    shortDescAr: 'منصة تعليمية ومحاكاة تفاعلية شاملة لـ 10 تطبيقات حكومية وخدمية سعودية بواقع 58 خدمة تفاعلية لكبار السن والمبتدئين.',
+    fullDesc: 'Tamkeen is a pioneering mobile application engineered with Flutter to bridge the digital divide in Saudi Arabia. It provides fully safe, interactive sandbox simulations mirroring real-life official apps (Tawakkalna, Absher, Nafath, Najiz, Sehhaty, WhatsApp, etc.). Features an intelligent AI guide ("Rafiqi") with voice assistance and a full administrative dashboard synchronized in real-time with Firebase Firestore.',
+    fullDescAr: 'تمكين هو تطبيق جوال متقدم مبني بإطار عمل Flutter لكسر الفجوة الرقمية وتمكين كبار السن من استخدام الخدمات الرقمية الحكومية والخدمية (توكلنا، أبشر، نفاذ، ناجز، صحتي، واتساب، بنك الراجحي). يضم محاكاة تفاعلية كاملة، ومساعد ذكي رفيقي بالصوت والدردشة، مع لوحة تحكم إدارية متصلة لحظياً بـ Firebase Firestore.',
+    tags: ['Flutter', 'Dart', 'Clean Architecture', 'BLoC / Cubit', 'Firebase Firestore', 'AI Assistant', 'Interactive Simulation'],
+    features: [
+      'Simulates 10 Saudi public applications across 58 end-to-end interactive scenarios',
+      'Multi-modal learning: HD video guides, step-by-step interactive walk-throughs, zoomable visual assets',
+      'Rafiqi (رفيقي) Smart AI Assistant with chat guidance and voice synthesis',
+      'Real-time Admin Dashboard for dynamic curriculum updates and asset sync',
+      'Clean Architecture with feature-first modular decomposition'
+    ],
+    featuresAr: [
+      'محاكاة تفاعلية كاملة لـ 10 تطبيقات رئيسية عبر 58 سيناريو خدمي حقيقي',
+      'تنوع أساليب التعلم: فيديوهات عالية الدقة، شروحات خطوة بخطوة، صور تفاعلية مكبرة',
+      'المساعد الذكي (رفيقي) لدعم وتوجيه المتعلمين بالصوت والدردشة الفورية',
+      'لوحة تحكم إدارية متزامنة لحظياً مع Firebase Firestore لإدارة الدروس والمحتوى',
+      'مبني بالكامل وفق معايير Clean Architecture وبنية كود عالية الجودة'
+    ],
+    metrics: [
+      { label: 'Supported Apps', labelAr: 'التطبيقات المدعومة', value: '10' },
+      { label: 'Interactive Services', labelAr: 'خدمات المحاكاة', value: '58' },
+      { label: 'UI Frame Rate', labelAr: 'معدل الإطارات', value: '60 FPS' },
+    ],
+    githubUrl: 'https://github.com/EhabAhmedSaber/tamkeen_app',
+    iconName: 'ShieldCheck',
+    gradient: 'from-blue-600 via-cyan-500 to-teal-400',
+    featured: true
+  },
+  {
+    id: 'masar-app',
+    title: 'Masar Educational App (مسار)',
+    titleAr: 'تطبيق مسار التعليمي الذكي',
+    category: 'AI & Educational',
+    shortDesc: 'Comprehensive e-learning application featuring real-time LaTeX math rendering, timed adaptive quizzes, and clean state handling.',
+    shortDescAr: 'تطبيق تعليمي متطور لدعم طلاب الثانوية والجامعات بمحرك متقدم لصيغ الرياضيات والفيزياء LaTeX، واختبارات تفاعلية بوقت محدد.',
+    fullDesc: 'Masar delivers an ultra-smooth learning ecosystem engineered with Flutter & BLoC/Cubit. It integrates complex mathematical formula rendering (fractions, exponents, matrices) with zero lag, countdown exam timers with state preservation, dynamic lesson unlocking algorithms, and exhaustive automated test suites.',
+    fullDescAr: 'مسار هو تطبيق تعليمي ذكي مصمم لتقديم أفضل تجربة لطلاب المدارس والجامعات. يحتوي على محرك مخصص لمعالجة المعادلات الرياضية والفيزيائية المعقدة (LaTeX)، نظام امتحانات تفاعلية مع عد تنازلي وحفظ للحالات، خوارزمية فتح الدروس المتسلسلة، وتغطية اختبارات برمجية شاملة.',
+    tags: ['Flutter', 'Dart', 'LaTeX Engine', 'Clean Architecture', 'Bloc / Cubit', 'Automated Testing', 'UI Animation'],
+    features: [
+      'Native LaTeX mathematical & scientific equation parser and renderer',
+      'Real-time exam countdown system with background state persistence',
+      'Interactive video lesson player with speed control and progress persistence',
+      'Course prerequisite engine with sequential level progression',
+      'Full unit & cubit test coverage validating business rules'
+    ],
+    featuresAr: [
+      'محرك متقدم لعرض المعادلات والصيغ الرياضية والعلمية بدقة عالية بدون تأخير',
+      'نظام امتحانات تفاعلي بمؤقت زمني ذكي يحفظ تقدم الطالب حتى في حال انقطاع التطبيق',
+      'مشغل فيديو تفاعلي مع التحكم في سرعة العرض وحفظ التقدم التلقائي',
+      'خوارزمية تسلسل فتح المستويات والمحاضرات طبقاً لأداء الطالب',
+      'تغطية اختبارات برمجية كاملة لمنطق الـ Cubit وحالات النجاح والخطأ'
+    ],
+    metrics: [
+      { label: 'Test Coverage', labelAr: 'تغطية الاختبارات', value: '95%+' },
+      { label: 'Math Rendering Lag', labelAr: 'سرعة معالجة المعادلات', value: '<16ms' },
+      { label: 'Crash Rate', labelAr: 'معدل الاستقرار', value: '0.0%' },
+    ],
+    githubUrl: 'https://github.com/EhabAhmedSaber/masar_app',
+    iconName: 'GraduationCap',
+    gradient: 'from-purple-600 via-indigo-500 to-blue-500',
+    featured: true
+  },
+  {
+    id: 'task-manager-app',
+    title: 'Task Manager Pro (Clean Arch)',
+    titleAr: 'تطبيق إدارة المهام والمشاريع الاحترافي',
+    category: 'Clean Architecture',
+    shortDesc: 'Production-ready offline-first productivity app with Hive DB, Dio networking, Mocktail testing, and split-per-abi optimization.',
+    shortDescAr: 'تطبيق لإدارة المهام والمشاريع يعمل بدون إنترنت Offline-first باستخدام قاعدة بيانات Hive وDio وهندسة برمجية صارمة.',
+    fullDesc: 'A showcase of senior mobile engineering craftsmanship: built from the ground up using strict Clean Architecture (Data, Domain, Presentation) combined with Feature-First packaging. Features instant local caching via Hive, custom Dio network interceptors, dark mode aesthetic, full bloc_test test suites, and 65% smaller APK sizes using split-per-abi compilation.',
+    fullDescAr: 'نموذج احترافي لمعايير هندسة البرمجيات المتقدمة: مبني بمعمارية Clean Architecture مع فصل تام للطبقات، تخزين محلي فائق السرعة عبر Hive، شبكات مؤمنة باستخدام Dio Interceptors، دعم الوضع الليلي الداكن، واختبارات شاملة عبر Mocktail مع تقليص حجم الـ APK بنسبة 65%.',
+    tags: ['Flutter', 'Hive DB', 'Clean Architecture', 'Dio HTTP', 'Bloc Test', 'Mocktail', 'Offline-First'],
+    features: [
+      'Strict separation of Domain, Data, and Presentation layers',
+      'Ultra-fast local caching with Hive NoSQL embedded engine',
+      'Offline-first synchronization with resilient conflict handling',
+      'Comprehensive Mocktail unit & BLoC state verification tests',
+      'Split-per-ABI build output yielding ultra-lightweight ~12MB APKs'
+    ],
+    featuresAr: [
+      'فصل صارم بين طبقات الأعمال Domain، البيانات Data، والواجهة Presentation',
+      'تخزين محلي فائق السرعة بدون استهلاك للبطارية عبر محرك Hive المدمج',
+      'مزامنة تعمل دون انترنت مع معالجة ذكية للأخطاء وحفظ التعديلات',
+      'حزمة اختبارات شاملة تغطي كافة تدفقات الحالات والاعتماديات باستخدام Mocktail',
+      'بناء إنتاج متقدم بنظام Split-per-ABI يقلل حجم التطبيق إلى 12 ميجابايت فقط'
+    ],
+    metrics: [
+      { label: 'APK Size', labelAr: 'حجم ملف الـ APK', value: '~12 MB' },
+      { label: 'Offline Speed', labelAr: 'سرعة القراءة المحلية', value: '<5ms' },
+      { label: 'Code Health', labelAr: 'معيار جودة الكود', value: 'Grade A' },
+    ],
+    githubUrl: 'https://github.com/EhabAhmedSaber/task_manager_app',
+    iconName: 'CheckSquare',
+    gradient: 'from-emerald-500 via-teal-600 to-cyan-600',
+    featured: true
+  },
+  {
+    id: 'movies-app',
+    title: 'Movies & Cinema Explorer',
+    titleAr: 'تطبيق استكشاف الأفلام والسينما العالمية',
+    category: 'Clean Architecture',
+    shortDesc: 'Dynamic cinema discovery app with RESTful API integration, infinite scrolling pagination, and interactive trailer playback.',
+    shortDescAr: 'تطبيق لمتابعة وتصفح أحدث الأفلام والمسلسلات مع استهلاك لحظي لـ REST API وتصفح لا نهائي مع كاش للصور.',
+    fullDesc: 'Consumes TMDB APIs with optimized caching headers and dynamic pagination. Features hero animations, shimmer skeleton loaders, search debounce, and fluid trailer preview modals.',
+    fullDescAr: 'استهلاك متقدم لواجهات TMDB مع تصفية ديناميكية، تحميل لا نهائي وسريع للبيانات، تأثيرات بصرية وانتقالات Hero سلسة بين الشاشات مع وضع حفظ البيانات المؤقتة.',
+    tags: ['Flutter', 'REST API', 'Infinite Scroll', 'Shimmer Loading', 'State Management'],
+    features: [
+      'Real-time movie trending feed & multi-filter search',
+      'Debounced live search with instantaneous result preview',
+      'Smooth Hero widget transitions and shimmer loading states',
+      'Comprehensive error boundary & network recovery handlers'
+    ],
+    featuresAr: [
+      'تغذية لحظية لأحدث الأفلام وقوائم المشاهدة مع فلاتر حسب التصنيف',
+      'بحث لحظي مع تقنية Debounce لتفادي استنزاف الـ API',
+      'انتقالات Hero سلسة بين بطاقة الفيلم وشاشة التفاصيل مع Shimmer Effect',
+      'معالجة استثنائية لأخطاء الشبكة وانقطاع الاتصال'
+    ],
+    metrics: [
+      { label: 'Response Time', labelAr: 'زمن الاستجابة', value: '<120ms' },
+      { label: 'Smoothness', labelAr: 'نعومة الواجهات', value: '60 FPS' },
+      { label: 'API Endpoints', labelAr: 'النقاط البرمجية', value: '12+' },
+    ],
+    githubUrl: 'https://github.com/EhabAhmedSaber/Movies-app',
+    iconName: 'Film',
+    gradient: 'from-rose-500 via-pink-600 to-red-500'
+  },
+  {
+    id: 'carify-app',
+    title: 'Carify / Auto E-Commerce',
+    titleAr: 'تطبيق كاريفاي للتجارة والخدمات',
+    category: 'E-Commerce',
+    shortDesc: 'Modern mobile commerce experience with catalog management, real-time cart state, and streamlined checkout.',
+    shortDescAr: 'تطبيق تجارة إلكترونية متكامل للسيارات ومستلزماتها مع سلة شراء لحظية وتدفق دفع منظم وسلس.',
+    fullDesc: 'Modern e-commerce architecture supporting dynamic category filtering, persistent cart state across sessions, interactive item quantity steppers, and validation-ready checkout screens.',
+    fullDescAr: 'واجهة تجارة إلكترونية متطورة تدعم الفلترة المتقدمة، حفظ حالة السلة بشكل دائم، حسابات الضرائب والشحن، وتجربة إتمام طلب سلسة للغاية.',
+    tags: ['Flutter', 'E-Commerce', 'Cart Management', 'Clean UI', 'State Flow'],
+    features: [
+      'Reactive cart management with immediate price calculation',
+      'Search by category, price range, and attributes',
+      'Animated order confirmation flow with celebration micro-interactions',
+      'Clean modular folder organization for rapid scaling'
+    ],
+    featuresAr: [
+      'إدارة تفاعلية لسلة المشتريات مع تحديث فوري للمجاميع والخصومات',
+      'بحث وفلترة ذكية حسب التصنيف والماركة والأسعار',
+      'شاشات تأكيد الطلب مصحوبة بتأثيرات حركية جذابة',
+      'هيكلية برمجية منظمة قابلة للتوسع والتطوير السريع'
+    ],
+    metrics: [
+      { label: 'Checkout Steps', labelAr: 'خطوات الشراء', value: '2 Steps' },
+      { label: 'Cart Latency', labelAr: 'سرعة تحديث السلة', value: 'Instant' },
+      { label: 'State Sync', labelAr: 'مزامنة الحالة', value: '100%' },
+    ],
+    githubUrl: 'https://github.com/EhabAhmedSaber/carify',
+    iconName: 'ShoppingBag',
+    gradient: 'from-amber-500 via-orange-600 to-red-500'
+  },
+  {
+    id: 'store-app',
+    title: 'Digital Electronics Store',
+    titleAr: 'متجر الإلكترونيات الذكي',
+    category: 'E-Commerce',
+    shortDesc: 'Clean aesthetic electronics store with dynamic product catalog, discount calculations, and seamless navigation.',
+    shortDescAr: 'متجر إلكترونيات بأحدث أساليب التصميم والتنقل، مع حساب الخصومات واستعراض المواصفات بدقة.',
+    fullDesc: 'Engineered with Flutter focusing on responsive layout across various phone aspect ratios and tablets. Features dynamic badge indicators, detailed specs drawer, and smooth hero transitions.',
+    fullDescAr: 'تطبيق متجر إلكترونيات متجاوب مع جميع أحجام الشاشات والهواتف، يبرز مواصفات الأجهزة مع نظام تقييمات وعروض ترويجية تفاعلية.',
+    tags: ['Flutter', 'Responsive UI', 'Electronics Store', 'State Management'],
+    features: [
+      'Responsive design adapting across diverse screen sizes',
+      'Detailed product spec sheet with expandable cards',
+      'Favorite wishlist with local state management',
+      'Light & dark dynamic theme styling'
+    ],
+    featuresAr: [
+      'تصميم متجاوب بالكامل يتكيف مع شاشات الهواتف والأجهزة اللوحية',
+      'شاشة مواصفات تقنية تفصيلية مع بطاقات قابلة للتوسيع والتفاعل',
+      'قائمة المفضلة مع حفظ محلي لحظي للمنتجات المختارة',
+      'دعم كامل للوضعين الداكن والفاتح بتناسق عالي'
+    ],
+    metrics: [
+      { label: 'Supported Devices', labelAr: 'الأجهزة المدعومة', value: 'Phone & Tab' },
+      { label: 'Render Speed', labelAr: 'سرعة العرض', value: '60 FPS' },
+      { label: 'User Rating', labelAr: 'تقييم التجربة', value: '4.9/5' },
+    ],
+    githubUrl: 'https://github.com/EhabAhmedSaber/Store-app',
+    iconName: 'Smartphone',
+    gradient: 'from-cyan-500 via-blue-600 to-indigo-700'
+  }
+];
+
+export const SKILL_CATEGORIES: SkillCategory[] = [
+  {
+    title: 'Mobile & Framework',
+    titleAr: 'تطوير الهواتف وإطار العمل',
+    icon: 'Smartphone',
+    skills: [
+      { name: 'Flutter SDK (3.x)', level: 98, description: 'Custom widgets, RenderObjects, animations, slivers, responsive layouts', descriptionAr: 'بناء واجهات متقدمة، رسوم متحركة، Slivers، وتصميم متجاوب', highlight: true },
+      { name: 'Dart Language (3.x)', level: 95, description: 'Null safety, records, patterns, isolates, asynchronous programming, streams', descriptionAr: 'برمجة غير متزامنة، معالجة Streams، وأنماط Dart 3 الحديثة', highlight: true },
+      { name: 'Android / Native Bridge', level: 85, description: 'Platform channels, Gradle configurations, native splash & permissions', descriptionAr: 'قنوات الاتصال الأصلية Platform Channels، وضبط Gradle والصلاحيات' },
+      { name: 'Cross-Platform UI/UX', level: 95, description: 'Pixel-perfect Material 3 & Cupertino adaptation, fluid micro-interactions', descriptionAr: 'مطابقة دقيقة لتصميمات Figma و Material 3 وتفاعلات ناعمة' }
+    ]
+  },
+  {
+    title: 'Architecture & Engineering',
+    titleAr: 'الهندسة المعمارية وأنماط التصميم',
+    icon: 'Layers',
+    skills: [
+      { name: 'Clean Architecture', level: 98, description: 'Strict separation of Presentation, Domain (Entities, Use Cases), and Data layers', descriptionAr: 'فصل صارم بين طبقات العرض ومجال الأعمال والبيانات لضمان قابلية التوسع', highlight: true },
+      { name: 'SOLID Principles & OOP', level: 95, description: 'Decoupled, modular, highly maintainable, and enterprise-grade codebases', descriptionAr: 'كتابة كود معياري، قابل لإعادة الاستخدام والصيانة بأعلى المعايير' },
+      { name: 'Design Patterns', level: 92, description: 'Repository, Factory, Singleton, Observer, Adapter, Dependency Injection', descriptionAr: 'تطبيق نماذج التصميم المعيارية كـ Repository و DI و Observer' },
+      { name: 'Feature-First Modularity', level: 96, description: 'Autonomous feature modules enabling enterprise scalability and team collaboration', descriptionAr: 'تقسيم المشروع لموديولات مستقلة لكل ميزة لتسهيل العمل الجماعي والتوسع' }
+    ]
+  },
+  {
+    title: 'State Management',
+    titleAr: 'إدارة الحالة (State Management)',
+    icon: 'Cpu',
+    skills: [
+      { name: 'BLoC & Cubit (flutter_bloc)', level: 98, description: 'Predictable unidirectional data flows, reactive state transformation, clean events', descriptionAr: 'التدفق الأحادي للبيانات، إدارة الحالات التفاعلية، ومعالجة الأحداث باحترافية', highlight: true },
+      { name: 'Provider', level: 92, description: 'Context-based dependency dispatch and lightweight state listening', descriptionAr: 'إدارة حالة خفيفة وتوزيع الاعتماديات بكفاءة' },
+      { name: 'Riverpod', level: 88, description: 'Compile-safe providers, auto-dispose, family scoping', descriptionAr: 'إدارة حالة آمنة برمجياً مع دعم الـ Scoping والتخلص التلقائي' },
+      { name: 'Reactive Programming (RxDart)', level: 88, description: 'Debounce, switchMap, combineLatest stream manipulations', descriptionAr: 'معالجة التدفقات المعقدة ومزامنة البيانات اللحظية' }
+    ]
+  },
+  {
+    title: 'Storage, APIs & Backend',
+    titleAr: 'التخزين، الشبكات والسحابة',
+    icon: 'Database',
+    skills: [
+      { name: 'Hive DB (Offline-First)', level: 95, description: 'Ultra-fast binary local NoSQL storage, custom TypeAdapters, encryption', descriptionAr: 'تخزين محلي ثنائي فائق السرعة، تشفير وتخصيص محولات النوع', highlight: true },
+      { name: 'Dio & RESTful Networking', level: 96, description: 'Automated interceptors, JWT refresh flow, error transformers, cancellation tokens', descriptionAr: 'معترضو الطلبات التلقائية، تجديد التوكنات، وإلغاء الطلبات بكفاءة' },
+      { name: 'Firebase Ecosystem', level: 92, description: 'Cloud Firestore, Authentication, Cloud Storage, Push Notifications (FCM)', descriptionAr: 'قواعد بيانات سحابية لحظية، مصادقة مستخدمين، وإشعارات دفع' },
+      { name: 'SharedPreferences & Secure Storage', level: 94, description: 'Session tokens, user preferences, hardware-backed keystore integration', descriptionAr: 'حفظ تفضيلات المستخدم والتوكنات الحساسة بأعلى درجات الأمان' }
+    ]
+  },
+  {
+    title: 'Quality, Testing & DevOps',
+    titleAr: 'الجودة، الاختبارات و DevOps',
+    icon: 'Activity',
+    skills: [
+      { name: 'BLoC & Unit Testing', level: 92, description: 'bloc_test, mocktail, use case verification, domain contract testing', descriptionAr: 'اختبارات دقيقة لتدفق الحالات وحالات النجاح والفشل باستخدام mocktail', highlight: true },
+      { name: 'App Optimization & Profiling', level: 94, description: 'Flutter DevTools, memory leak triage, CPU profiling, 60fps frame budgeting', descriptionAr: 'فحص استهلاك الذاكرة والمعالج، التخلص من الـ Jank وضمان 60 إطار' },
+      { name: 'Split-per-ABI & ProGuard', level: 95, description: 'App bundling, R8 tree-shaking, shrinking APK size by up to 60%', descriptionAr: 'تقليص حجم ملفات التثبيت عبر R8 و Split-per-ABI لضمان خفة التطبيق' },
+      { name: 'Git & Agile Collaboration', level: 95, description: 'Gitflow, trunk-based development, semantic commits, PR code reviews', descriptionAr: 'إدارة الإصدارات، الفروع، ومراجعة الأكواد وفق أفضل الممارسات' }
+    ]
+  }
+];
+
+export const EXPERIENCE_DATA: ExperienceItem[] = [
+  {
+    period: '2023 - Present',
+    periodAr: '2023 - حتى الآن',
+    role: 'Senior Flutter Software Engineer',
+    roleAr: 'مهندس أول تطبيقات فلاتر (Senior Flutter Engineer)',
+    company: 'Independent & Enterprise Client Solutions',
+    companyAr: 'حلول برمجية ومشاريع متقدمة للعملاء والشركات',
+    location: 'Remote / Hybrid',
+    locationAr: 'عن بُعد / هجين',
+    bullets: [
+      'Architected and delivered large-scale Flutter applications complying with Clean Architecture and strict test-driven methodologies.',
+      'Engineered "Tamkeen", an inclusive government services simulation platform supporting 10 Saudi public applications across 58 interactive workflows.',
+      'Pioneered "Masar", an educational mobile engine with instantaneous LaTeX mathematical formula rendering (<16ms) and resilient countdown state management.',
+      'Reduced mobile memory footprint by 35% and achieved rock-solid 60 FPS transitions through smart repainting boundaries and stream optimization.',
+      'Configured CI/CD split-per-ABI release pipelines cutting average APK sizes down to ~12MB.'
+    ],
+    bulletsAr: [
+      'هندسة وبناء تطبيقات فلاتر ضخمة وفق مبادئ Clean Architecture والبرمجة المعيارية القابلة للتوسع.',
+      'تطوير منصة "تمكين" الرائدة لمحاكاة 10 تطبيقات حكومية وخدمية سعودية بواقع 58 سيناريو تفاعلي عالي الدقة.',
+      'ابتكار محرك "مسار" التعليمي القادر على معالجة صيغ الرياضيات (LaTeX) في زمن قياسي أقل من 16 مللي ثانية مع حفظ حالات الامتحانات.',
+      'تحسين استهلاك الذاكرة بنسبة 35% وتحقيق ثبات كامل بمعدل 60 إطار بالثانية عبر تحسين مسارات إعادة الرسم.',
+      'ضبط خطوط الإنتاج البرمجية بتقنية Split-per-ABI لتقليص حجم ملفات الـ APK إلى قرابة 12 ميجابايت فقط.'
+    ],
+    technologies: ['Flutter 3.x', 'Dart 3', 'Clean Architecture', 'BLoC / Cubit', 'Firebase', 'Hive DB', 'Dio', 'Mocktail']
+  },
+  {
+    period: '2022 - 2023',
+    periodAr: '2022 - 2023',
+    role: 'Mobile Application Developer (Flutter & Dart)',
+    roleAr: 'مطور تطبيقات جوال (فلاتر ودارت)',
+    company: 'Mobile Engineering Lab',
+    companyAr: 'مختبر هندسة البرمجيات وتطبيقات الجوال',
+    location: 'Cairo, Egypt',
+    locationAr: 'القاهرة، مصر',
+    bullets: [
+      'Developed 8+ feature-rich mobile applications including e-commerce storefronts, cinema discovery apps, and task management solutions.',
+      'Implemented offline-first architectures utilizing Hive NoSQL database, ensuring uninterrupted user productivity without internet connectivity.',
+      'Integrated complex RESTful APIs with automated Dio interceptors, error fallback banners, and bearer token refreshing flows.',
+      'Crafted interactive custom animations, page route transitions, and responsive layouts tailored for both smartphones and tablets.'
+    ],
+    bulletsAr: [
+      'تطوير أكثر من 8 تطبيقات جوال غنية بالميزات تشمل المتاجر الإلكترونية، وتطبيقات الأفلام، وحلول إدارة المهام.',
+      'تطبيق بنية برمجية تدعم العمل بدون إنترنت Offline-First باستخدام قاعدة بيانات Hive فائقة السرعة.',
+      'ربط واجهات RESTful APIs المعقدة مع معترضي طلبات Dio، وآليات معالجة انقطاع الاتصال وتجديد التوكنات.',
+      'تصميم رسوم متحركة مخصصة وانتقالات سلسة بين الصفحات مع واجهات متجاوبة على مختلف قياسات الشاشات.'
+    ],
+    technologies: ['Flutter', 'Dart', 'Hive DB', 'REST API', 'Provider / BLoC', 'Git', 'Clean Code']
+  }
+];
+
+export const EDUCATION_DATA = {
+  degree: 'Bachelor of Computer Science / Information Technology',
+  degreeAr: 'بكالوريوس علوم الحاسب وتكنولوجيا المعلومات',
+  university: 'Reputable University in Egypt',
+  universityAr: 'جامعة معتمدة - جمهورية مصر العربية',
+  period: '2019 - 2023',
+  periodAr: '2019 - 2023',
+  grade: 'Excellent with Honors',
+  gradeAr: 'تقدير ممتاز مع مرتبة الشرف',
+  details: 'Specialized in Software Engineering, Data Structures & Algorithms, Object-Oriented Analysis & Design, Database Systems, and Mobile Systems Architecture.',
+  detailsAr: 'تخصص في هندسة البرمجيات، هياكل البيانات والخوارزميات، تحليل وتصميم النظم كائنية التوجه، أنظمة قواعد البيانات، ومعمارية تطبيقات الجوال.'
+};
