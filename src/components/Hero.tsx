@@ -45,7 +45,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onExploreProjects }) =
                   <div className="w-full h-full rounded-full bg-[#07090e] p-[3px]">
                     <div className="w-full h-full rounded-full overflow-hidden">
                       <img
-                        src="./profile.jpg"
+                        src="./profile.jpg?v=2"
                         alt="Ehab Ahmed Saber"
                         className="w-full h-full object-cover object-[50%_22%] scale-[1.45] origin-[50%_26%] transition-transform duration-500 group-hover:scale-[1.52]"
                       />
