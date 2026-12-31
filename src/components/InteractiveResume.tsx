@@ -180,7 +180,7 @@ Bachelor of Computer Science - Faculty of Computers and Information, Minia Unive
             <div id="printable-resume" className="space-y-8 bg-white text-slate-900 p-8 sm:p-12 rounded-2xl shadow-xl max-w-3xl mx-auto">
               
               {/* CV Header */}
-              <div className="border-b-2 border-slate-900 pb-6 flex flex-wrap items-start justify-between gap-4">
+              <div className="border-b-2 border-slate-900 pb-5 space-y-3">
                 <div>
                   <h1 className="text-3xl font-black tracking-tight text-slate-900 uppercase">
                     {PERSONAL_INFO.name}
@@ -193,27 +193,22 @@ Bachelor of Computer Science - Faculty of Computers and Information, Minia Unive
                   </p>
                 </div>
 
-                <div className="text-xs font-mono text-slate-700 space-y-1 sm:text-right">
-                  <div>
-                    <a href={`tel:${PERSONAL_INFO.phone}`} className="text-sky-700 font-bold hover:underline">
-                      {PERSONAL_INFO.phoneFormatted}
-                    </a>
-                  </div>
-                  <div>
-                    <a href={`mailto:${PERSONAL_INFO.email}`} className="text-sky-700 hover:underline">
-                      {PERSONAL_INFO.email}
-                    </a>
-                  </div>
-                  <div>
-                    <a href={PERSONAL_INFO.github} target="_blank" rel="noreferrer" className="text-sky-700 hover:underline">
-                      github.com/EhabAhmedSaber
-                    </a>
-                  </div>
-                  <div>
-                    <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noreferrer" className="text-sky-700 hover:underline">
-                      linkedin.com/in/ehabahmedsaber
-                    </a>
-                  </div>
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[11px] sm:text-xs font-mono text-slate-700 pt-2 border-t border-slate-200">
+                  <a href={`tel:${PERSONAL_INFO.phone}`} className="text-sky-700 font-bold hover:underline">
+                    {PERSONAL_INFO.phoneFormatted}
+                  </a>
+                  <span className="text-slate-400">•</span>
+                  <a href={`mailto:${PERSONAL_INFO.email}`} className="text-sky-700 hover:underline">
+                    {PERSONAL_INFO.email}
+                  </a>
+                  <span className="text-slate-400">•</span>
+                  <a href={PERSONAL_INFO.github} target="_blank" rel="noreferrer" className="text-sky-700 hover:underline">
+                    github.com/EhabAhmedSaber
+                  </a>
+                  <span className="text-slate-400">•</span>
+                  <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noreferrer" className="text-sky-700 hover:underline">
+                    linkedin.com/in/ehabahmedsaber
+                  </a>
                 </div>
               </div>
 
