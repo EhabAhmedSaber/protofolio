@@ -35,12 +35,34 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onExploreProjects }) =
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           
           {/* Left Column: Bio & Impact Pitch */}
-          <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div className="lg:col-span-7 space-y-6 text-center lg:text-start">
             
-            {/* Live Availability Tag */}
-            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-cyan-500/30 text-cyan-300 text-xs font-semibold backdrop-blur-md shadow-md shadow-cyan-950/40">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>{t('Flutter Developer @ CyberCode Software & Marketing', 'مطور تطبيقات فلاتر بشركة CyberCode للبرمجة والتسويق الإلكتروني')}</span>
+            {/* Circular Profile Avatar + Availability Tag */}
+            <div className="flex flex-col items-center lg:items-start gap-4">
+              <div className="relative group">
+                <div className="absolute -inset-1.5 rounded-full bg-gradient-to-tr from-cyan-400 via-sky-500 to-indigo-500 opacity-60 blur-md group-hover:opacity-90 transition-opacity duration-500 animate-pulse-glow" />
+                <div className="relative w-28 h-28 sm:w-32 sm:h-32 rounded-full p-[3px] bg-gradient-to-tr from-cyan-400 via-sky-500 to-indigo-500 shadow-xl shadow-cyan-500/25">
+                  <div className="w-full h-full rounded-full bg-[#07090e] p-[3px]">
+                    <div className="w-full h-full rounded-full overflow-hidden">
+                      <img
+                        src="./profile.jpg"
+                        alt="Ehab Ahmed Saber"
+                        className="w-full h-full object-cover object-[50%_22%] scale-[1.45] origin-[50%_26%] transition-transform duration-500 group-hover:scale-[1.52]"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <span
+                  className="absolute bottom-1.5 right-1.5 w-5 h-5 rounded-full bg-emerald-400 border-[3px] border-[#07090e] shadow-md shadow-emerald-500/50"
+                  title={t('Available for work', 'متاح للعمل')}
+                />
+              </div>
+
+              {/* Live Availability Tag */}
+              <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-cyan-500/30 text-cyan-300 text-xs font-semibold backdrop-blur-md shadow-md shadow-cyan-950/40">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                <span>{t('Flutter Developer @ CyberCode Software & Marketing', 'مطور تطبيقات فلاتر بشركة CyberCode للبرمجة والتسويق الإلكتروني')}</span>
+              </div>
             </div>
 
             {/* Main Headline */}
