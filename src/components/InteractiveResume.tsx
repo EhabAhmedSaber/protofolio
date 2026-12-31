@@ -45,7 +45,7 @@ LinkedIn: ${PERSONAL_INFO.linkedin}
 Location: ${PERSONAL_INFO.location}
 
 PROFESSIONAL SUMMARY
-Passionate Senior Flutter Developer with proven expertise delivering production-ready Android & iOS mobile applications using Clean Architecture, MVVM design pattern, and comprehensive state management solutions (BLoC, Cubit, Provider, Riverpod, GetX). Experienced in crafting scalable architectures, offline-first local caching, and seamless cross-platform user experiences.
+Senior Flutter Developer with over 4 years (4+ years) of hands-on experience delivering production-ready Android & iOS mobile applications using Clean Architecture, MVVM design pattern, and comprehensive state management solutions (BLoC, Cubit, Provider, Riverpod, GetX). Experienced in crafting scalable architectures, offline-first local caching, and seamless cross-platform user experiences.
 
 CORE COMPETENCIES & TECHNICAL SKILLS
 - Mobile & Framework: Flutter SDK 3.x, Dart 3.x, Android SDK, Platform Channels, Responsive Layouts.
@@ -189,7 +189,7 @@ Bachelor of Computer Science - Faculty of Computers and Information, Minia Unive
                     {PERSONAL_INFO.role}
                   </h2>
                   <p className="text-xs text-slate-600 mt-1">
-                    {PERSONAL_INFO.location}
+                    {PERSONAL_INFO.location} • <strong className="text-slate-800">4+ Years of Experience</strong>
                   </p>
                 </div>
 
@@ -224,7 +224,7 @@ Bachelor of Computer Science - Faculty of Computers and Information, Minia Unive
                 </h3>
                 <p className="text-xs leading-relaxed text-slate-700">
                   {PERSONAL_INFO.tagline}
-                  {' '}Accomplished Senior Flutter Developer with demonstrated expertise delivering production Flutter apps conforming to Clean Architecture, MVVM, versatile state management (BLoC, Provider, Riverpod, GetX), offline-first caching via Hive, and split-per-abi APK optimization. Proven track record leading the architecture of high-impact government simulation platforms (Tamkeen) and latency-critical mathematical engines (Masar).
+                  {' '}Proven track record delivering production mobile apps featuring offline-first caching via Hive, split-per-abi APK optimization, high-impact government simulation platforms (Tamkeen), and latency-critical mathematical engines (Masar).
                 </p>
               </div>
 
