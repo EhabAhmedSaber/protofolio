@@ -61,7 +61,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onExploreProjects }) =
               {/* Live Availability Tag */}
               <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-cyan-500/30 text-cyan-300 text-xs font-semibold backdrop-blur-md shadow-md shadow-cyan-950/40">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span>{t('Flutter Developer @ CyberCode Software & Marketing', 'مطور تطبيقات فلاتر بشركة CyberCode للبرمجة والتسويق الإلكتروني')}</span>
+                <span>{t('Available for Senior Flutter Developer Roles & Projects', 'متاح للعمل والتوظيف كمطور فلاتر أول (Senior Flutter Developer)')}</span>
               </div>
             </div>
 
@@ -72,15 +72,15 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onExploreProjects }) =
                 {t("Ehab Ahmed", "إيهاب أحمد")}
               </span> <br />
               <span className="text-white font-extrabold text-3xl sm:text-4xl lg:text-5xl">
-                {t("Flutter Developer", "Flutter Developer")}
+                {t("Senior Flutter Developer", "Senior Flutter Developer")}
               </span>
             </h1>
 
             {/* Sub-tagline */}
             <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed font-normal">
               {t(
-                "Passionate Flutter Developer building high-performance, modern cross-platform mobile apps for Android & iOS using Clean Architecture, MVVM, and versatile State Management (BLoC, Provider, Riverpod, GetX).",
-                "مطور تطبيقات فلاتر (Flutter Developer) متخصص في بناء وتطوير تطبيقات أندرويد و iOS حديثة وعالية الأداء، بمعمارية Clean Architecture ونمط MVVM ومختلف حلول إدارة الحالة (BLoC, Provider, Riverpod, GetX)."
+                "Passionate Senior Flutter Developer building high-performance, modern cross-platform mobile apps for Android & iOS using Clean Architecture, MVVM, and versatile State Management (BLoC, Provider, Riverpod, GetX).",
+                "مطور تطبيقات فلاتر أول (Senior Flutter Developer) متخصص في بناء وتطوير تطبيقات أندرويد و iOS حديثة وعالية الأداء، بمعمارية Clean Architecture ونمط MVVM ومختلف حلول إدارة الحالة (BLoC, Provider, Riverpod, GetX)."
               )}
             </p>
 

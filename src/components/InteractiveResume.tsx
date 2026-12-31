@@ -37,7 +37,7 @@ export const InteractiveResume: React.FC<InteractiveResumeProps> = ({ isOpen, on
   const getAtsText = () => {
     return `
 EHAB AHMED SABER
-Flutter Developer
+Senior Flutter Developer
 Phone: ${PERSONAL_INFO.phoneFormatted} (${PERSONAL_INFO.phone})
 Email: ${PERSONAL_INFO.email}
 GitHub: ${PERSONAL_INFO.github}
@@ -45,7 +45,7 @@ LinkedIn: ${PERSONAL_INFO.linkedin}
 Location: ${PERSONAL_INFO.location}
 
 PROFESSIONAL SUMMARY
-Passionate Flutter Developer with proven expertise delivering production-ready Android & iOS mobile applications using Clean Architecture, MVVM design pattern, and comprehensive state management solutions (BLoC, Cubit, Provider, Riverpod, GetX). Experienced in crafting scalable architectures, offline-first local caching, and seamless cross-platform user experiences.
+Passionate Senior Flutter Developer with proven expertise delivering production-ready Android & iOS mobile applications using Clean Architecture, MVVM design pattern, and comprehensive state management solutions (BLoC, Cubit, Provider, Riverpod, GetX). Experienced in crafting scalable architectures, offline-first local caching, and seamless cross-platform user experiences.
 
 CORE COMPETENCIES & TECHNICAL SKILLS
 - Mobile & Framework: Flutter SDK 3.x, Dart 3.x, Android SDK, Platform Channels, Responsive Layouts.
@@ -224,7 +224,7 @@ Bachelor of Computer Science - Faculty of Computers and Information, Minia Unive
                 </h3>
                 <p className="text-xs leading-relaxed text-slate-700">
                   {PERSONAL_INFO.tagline}
-                  {' '}Accomplished Senior Mobile Application Engineer with demonstrated expertise delivering production Flutter apps conforming to strict Clean Architecture, BLoC/Cubit unidirectional state flows, offline-first caching via Hive, and split-per-abi APK optimization. Proven track record leading the architecture of high-impact government simulation platforms (Tamkeen) and latency-critical mathematical engines (Masar).
+                  {' '}Accomplished Senior Flutter Developer with demonstrated expertise delivering production Flutter apps conforming to Clean Architecture, MVVM, versatile state management (BLoC, Provider, Riverpod, GetX), offline-first caching via Hive, and split-per-abi APK optimization. Proven track record leading the architecture of high-impact government simulation platforms (Tamkeen) and latency-critical mathematical engines (Masar).
                 </p>
               </div>
 

@@ -75,7 +75,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onToggleTerminal }
               {t('Ehab Ahmed', 'إيهاب أحمد')}
             </span>
             <span className="text-[10px] font-mono text-cyan-400 font-semibold tracking-wider uppercase">
-              Flutter Engineer
+              Senior Flutter Developer
             </span>
           </div>
         </a>
