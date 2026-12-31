@@ -186,7 +186,7 @@ export const Contact: React.FC = () => {
                   <LinkedinIcon size={18} className="text-slate-400 group-hover:text-cyan-400" />
                   <div className="text-left">
                     <div className="text-xs font-bold text-white">LinkedIn</div>
-                    <div className="text-[10px] text-slate-400">Ehab Ahmed</div>
+                    <div className="text-[10px] text-slate-400">/in/ehabahmedsaber</div>
                   </div>
                 </a>
               </div>

@@ -211,7 +211,7 @@ Bachelor of Computer Science - Faculty of Computers and Information, Minia Unive
                   </div>
                   <div>
                     <a href={PERSONAL_INFO.linkedin} target="_blank" rel="noreferrer" className="text-sky-700 hover:underline">
-                      linkedin.com/in/ehab-ahmed-saber
+                      linkedin.com/in/ehabahmedsaber
                     </a>
                   </div>
                 </div>

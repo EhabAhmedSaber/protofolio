@@ -77,4 +77,4 @@ The production output will be generated inside the `dist/` directory, ready to d
 - **Ehab Ahmed Saber**
 - **GitHub:** [@EhabAhmedSaber](https://github.com/EhabAhmedSaber)
 - **Email:** ehabahmedelsheikh@gmail.com
-- **LinkedIn:** [Ehab Ahmed Saber](https://www.linkedin.com/in/ehab-ahmed-saber)
+- **LinkedIn:** [Ehab Ahmed Saber](https://www.linkedin.com/in/ehabahmedsaber)

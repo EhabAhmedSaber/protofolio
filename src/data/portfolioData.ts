@@ -13,7 +13,7 @@ export const PERSONAL_INFO = {
   phone: '01025273191',
   phoneFormatted: '+20 102 527 3191',
   github: 'https://github.com/EhabAhmedSaber',
-  linkedin: 'https://www.linkedin.com/in/ehab-ahmed-saber',
+  linkedin: 'https://www.linkedin.com/in/ehabahmedsaber',
   whatsapp: 'https://wa.me/201025273191',
   location: 'Cairo, Egypt (Available Globally / Remote & Relocation)',
   locationAr: 'القاهرة، مصر (متاح للعمل عن بُعد وللانتقال دولياً)',

@@ -3,7 +3,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { PERSONAL_INFO } from '../data/portfolioData';
 import { sounds } from '../utils/sound';
 import { PhoneSimulator } from './PhoneSimulator';
-import { GithubIcon } from './Icons';
+import { GithubIcon, LinkedinIcon } from './Icons';
 import {
   FileText,
   Sparkles,
@@ -103,6 +103,31 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onExploreProjects }) =
                 <span>{t('View Production Apps', 'استكشاف المشاريع والتطبيقات')}</span>
                 <ArrowRight size={16} className={`transition-transform group-hover:translate-x-1 ${isRtl ? 'rotate-180' : ''}`} />
               </button>
+
+              <div className="flex items-center gap-2">
+                <a
+                  href={PERSONAL_INFO.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={() => sounds.playClick()}
+                  aria-label="GitHub Profile"
+                  title="GitHub"
+                  className="p-3.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-300 hover:text-cyan-400 border border-white/15 hover:border-cyan-500/40 transition-all duration-300"
+                >
+                  <GithubIcon size={18} />
+                </a>
+                <a
+                  href={PERSONAL_INFO.linkedin}
+                  target="_blank"
+                  rel="noreferrer"
+                  onClick={() => sounds.playClick()}
+                  aria-label="LinkedIn Profile"
+                  title="LinkedIn"
+                  className="p-3.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-300 hover:text-cyan-400 border border-white/15 hover:border-cyan-500/40 transition-all duration-300"
+                >
+                  <LinkedinIcon size={18} />
+                </a>
+              </div>
             </div>
 
             {/* Quick Metrics Bar */}
