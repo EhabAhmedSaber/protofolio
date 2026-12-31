@@ -63,13 +63,6 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResume, onToggleTerminal }
           onClick={() => sounds.playClick()}
           className="flex items-center gap-2 group"
         >
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-600 to-blue-600 flex items-center justify-center p-[2px] shadow-lg shadow-cyan-500/20 group-hover:shadow-cyan-500/40 transition-all duration-300">
-            <div className="w-full h-full bg-[#0a0d14] rounded-[10px] flex items-center justify-center">
-              <span className="font-mono font-black text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400 text-lg">
-                &lt;E/&gt;
-              </span>
-            </div>
-          </div>
           <div className="flex flex-col">
             <span className="font-extrabold text-white text-base tracking-tight group-hover:text-cyan-400 transition-colors">
               {t('Ehab Ahmed', 'إيهاب أحمد')}

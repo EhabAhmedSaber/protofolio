@@ -23,9 +23,6 @@ export const Footer: React.FC<FooterProps> = ({ onToggleTerminal }) => {
         
         {/* Brand & Copy */}
         <div className="flex flex-col sm:flex-row items-center gap-3 text-center sm:text-left">
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-cyan-600 to-blue-600 flex items-center justify-center text-white font-mono font-bold text-xs">
-            &lt;E/&gt;
-          </div>
           <div>
             <div className="text-white font-bold text-sm">
               {t(PERSONAL_INFO.name, PERSONAL_INFO.nameAr)}
