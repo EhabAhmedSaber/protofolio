@@ -189,7 +189,7 @@ Bachelor of Computer Science - Faculty of Computers and Information, Minia Unive
                     {PERSONAL_INFO.role}
                   </h2>
                   <p className="text-xs text-slate-600 mt-1">
-                    {PERSONAL_INFO.location} • <strong className="text-slate-800">4+ Years of Experience</strong>
+                    {PERSONAL_INFO.location}
                   </p>
                 </div>
 
